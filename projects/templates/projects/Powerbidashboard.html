@@ -1,0 +1,181 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Power BI Sales Dashboard | DataForge</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">DataForge</a>
+
+        <a href="/" class="btn btn-outline-light">
+            ← Back to Portfolio
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="container py-5">
+
+    <h1 class="text-center fw-bold">
+        Sales Dashboard
+    </h1>
+
+    <p class="text-center text-muted mb-5">
+        Interactive Power BI Dashboard
+    </p>
+
+    <!-- Dashboard Image -->
+
+    <div class="text-center mb-5">
+
+        <img src="{% static 'home/images/projects/DashboardPBI.png' %}"
+             class="img-fluid rounded shadow"
+             style="max-width:1000px;"
+             alt="Power BI Dashboard">
+
+    </div>
+
+    <!-- Project Summary -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Project Summary</h2>
+
+        <p>
+
+            This project presents an interactive Sales Dashboard built using
+            Microsoft Power BI. It helps visualize sales performance,
+            profitability, customer trends and regional performance through
+            dynamic charts and KPIs.
+
+        </p>
+
+    </div>
+
+    <!-- Business Problem -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Business Problem</h2>
+
+        <p>
+
+            Organizations collect large amounts of sales data every day.
+            Without proper visualization it becomes difficult to identify
+            trends, monitor KPIs and make informed business decisions.
+
+            This dashboard solves that problem through interactive reports.
+
+        </p>
+
+    </div>
+
+    <!-- Tools Used -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Tools Used</h2>
+
+        <span class="badge bg-warning text-dark fs-6">Power BI</span>
+        <span class="badge bg-primary fs-6">Power Query</span>
+        <span class="badge bg-success fs-6">DAX</span>
+        <span class="badge bg-danger fs-6">Data Modeling</span>
+        <span class="badge bg-info fs-6">Data Visualization</span>
+
+    </div>
+
+    <!-- Dashboard Features -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Dashboard Features</h2>
+
+        <ul>
+
+            <li>Total Sales KPI</li>
+
+            <li>Total Profit KPI</li>
+
+            <li>Sales Trend Analysis</li>
+
+            <li>Regional Sales Performance</li>
+
+            <li>Category-wise Sales Analysis</li>
+
+            <li>Interactive Filters & Slicers</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Business Insights -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Business Insights</h2>
+
+        <ul>
+
+            <li>Add your first insight here.</li>
+
+            <li>Add your second insight here.</li>
+
+            <li>Add your third insight here.</li>
+
+            <li>Add your fourth insight here.</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="text-center mt-5">
+
+        <a href="{% static 'home/downloads/SalesDashboard.pbix' %}"
+           class="btn btn-warning btn-lg me-3"
+           download>
+
+            Download Power BI File
+
+        </a>
+
+        <a href="https://github.com/Alisha2117/PowerBI-Sales-Dashboard"
+           class="btn btn-dark btn-lg me-3">
+
+            GitHub Repository
+
+        </a>
+
+        <a href="/"
+           class="btn btn-primary btn-lg">
+
+            ← Back to Portfolio
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

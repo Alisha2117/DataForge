@@ -1,0 +1,179 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sales Performance Dashboard | DataForge</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">DataForge</a>
+
+        <a href="/" class="btn btn-outline-light">
+            ← Back to Portfolio
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="container py-5">
+
+    <h1 class="text-center fw-bold">
+        Sales Performance Dashboard
+    </h1>
+
+    <p class="text-center text-muted mb-5">
+        Excel Data Analytics Project
+    </p>
+
+    <!-- Dashboard Image -->
+
+    <div class="text-center mb-5">
+
+        <img src="{% static 'home/images/projects/Dashboard.png' %}"
+             class="img-fluid rounded shadow"
+             style="max-width:1000px;"
+             alt="Sales Performance Dashboard">
+
+    </div>
+
+    <!-- Project Information -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Project Information</h2>
+
+        <p><strong>Project Type:</strong> Excel Dashboard</p>
+
+        <p><strong>Duration:</strong> 1 Day</p>
+
+        <p><strong>Tools:</strong> Excel, Pivot Tables, Charts</p>
+
+        <p><strong>Dataset:</strong> Sales Dataset</p>
+
+        <p><strong>Difficulty:</strong> Beginner to Intermediate</p>
+
+    </div>
+
+    <!-- Project Overview -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Project Overview</h2>
+
+        <p>
+
+            This project analyzes sales performance using Microsoft Excel.
+            An interactive dashboard was created to monitor revenue,
+            profit and sales trends across multiple regions and categories.
+
+        </p>
+
+    </div>
+
+    <!-- Tools Used -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Tools Used</h2>
+
+        <span class="badge bg-success fs-6">Excel</span>
+        <span class="badge bg-primary fs-6">Pivot Tables</span>
+        <span class="badge bg-warning text-dark fs-6">Pivot Charts</span>
+        <span class="badge bg-danger fs-6">Slicers</span>
+        <span class="badge bg-info fs-6">Conditional Formatting</span>
+
+    </div>
+
+    <!-- Dashboard Features -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Dashboard Features</h2>
+
+        <ul>
+
+            <li>Regional Sales Analysis</li>
+
+            <li>Category Analysis</li>
+
+            <li>Monthly Sales Trend</li>
+
+            <li>Interactive Slicers</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Business Insights -->
+
+    <div class="card shadow p-4 mb-4">
+
+        <h2>Business Insights</h2>
+
+        <ul>
+
+            <li>Highest performing region</li>
+
+            <li>Top selling category</li>
+
+            <li>Monthly sales trend</li>
+
+            <li>Most profitable products</li>
+
+            <li>Business recommendations</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="text-center mt-5">
+
+        <a href="{% static 'home/downloads/sales-performance-dashboard.xlsx' %}"
+           class="btn btn-success btn-lg me-3"
+           download>
+
+             Download Excel
+
+        </a>
+
+        <a href="https://github.com/Alisha2117/sales-performance-dashboard-excel"
+           target="_blank"
+           class="btn btn-dark btn-lg me-3">
+
+             GitHub Repository
+
+        </a>
+
+        <a href="/"
+           class="btn btn-primary btn-lg">
+
+            ← Back to Portfolio
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

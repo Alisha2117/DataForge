@@ -1,0 +1,66 @@
+body{
+    background:#f8f9fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.navbar{
+    box-shadow:0 3px 15px rgba(0,0,0,.15);
+}
+
+section{
+    padding-top:90px;
+    padding-bottom:90px;
+}
+
+.card{
+    border:none;
+    transition:.3s;
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+img{
+    border:6px solid white;
+}
+
+.btn{
+    border-radius:30px;
+}
+
+h1,h2,h3,h4,h5{
+    font-weight:bold;
+}
+
+footer{
+    margin-top:80px;
+}
+/* Certificate Cards */
+
+#certificates .card{
+    transition:0.3s;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+#certificates .card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+
+#certificates img{
+    height:260px;
+    object-fit:cover;
+}
+
+#certificates .btn{
+    border-radius:30px;
+    padding:10px 24px;
+}

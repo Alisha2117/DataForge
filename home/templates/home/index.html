@@ -1,0 +1,610 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataForge | Benazir Parween</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">DataForge</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#certificates">Certificates</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacts">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<section class="container py-5">
+
+    <div class="row align-items-center">
+
+        <!-- Left Side -->
+
+        <div class="col-lg-6">
+
+            <h5 class="text-primary">Hello, I'm</h5>
+
+            <h1 class="display-3 fw-bold">
+                Benazir Parween
+            </h1>
+
+            <h3 class="text-secondary mb-3">
+                Aspiring Data Analyst
+            </h3>
+
+            <p class="lead">
+                MCA Graduate passionate about Data Analytics, Python, SQL, Power BI and Django.
+                I enjoy transforming data into meaningful insights and building practical solutions.
+            </p>
+
+            <a href="#projects" class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+                View Projects
+            </a>
+            <a href="{% static 'home/downloads/Benazir_Parween_Resume.pdf' %}"
+   class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow"
+   download>
+ Download Resume
+
+</a>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="col-lg-6 text-center">
+
+            
+
+            <img
+                src="{% static 'home/images/profile.jpeg' %}"
+                class="img-fluid rounded-circle shadow"
+                style="width:450px;height:450px;object-fit:cover;"
+                alt="Benazir">
+
+        </div>
+
+    </div>
+
+</section>
+<section id="about" class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">About Me</h2>
+
+        <p class="text-muted">
+            Get to know me better.
+        </p>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-lg-12">
+
+            <p class="lead text-center">
+
+                I'm <strong>Benazir Parween</strong>, an MCA graduate with a strong interest in
+                Data Analytics and Business Intelligence.
+
+                I enjoy working with Python, SQL, Power BI, Excel and Django to
+                build practical solutions and solve real-world problems using data.
+
+                Currently, I'm building projects to strengthen my analytical,
+                programming and visualization skills.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="skills" class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">Skills</h2>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4">
+                <i class="bi bi-filetype-py display-4 text-primary"></i>
+
+<h5 class="mt-3">Python</h5>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4">
+                <i class="bi bi-database-fill display-4 text-success"></i>
+                <h5>SQL</h5>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4">
+                <i class="bi bi-bar-chart-fill display-4 text-warning"></i>
+                <h5>Power BI</h5>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4">
+                <i class="bi bi-globe display-4 text-danger"></i>
+                <h5>Django</h5>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section id="projects" class="container py-5">
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">Featured Projects</h2>
+
+    </div>
+    <div class="row g-4">
+
+    <div class="col-md-6">
+
+    <div class="card shadow h-100">
+
+        <img src="{% static 'home/images/projects/Dashboard.png' %}"
+             class="card-img-top"
+             alt="Sales Performance Dashboard">
+
+        <div class="card-body">
+
+            <h4>Sales Performance Dashboard</h4>
+
+            <p>
+                Interactive Excel dashboard built using Pivot Tables,
+                Pivot Charts, Slicers and Conditional Formatting to
+                analyze sales performance across different regions,
+                categories and time periods.
+            </p>
+
+            <span class="badge bg-primary">Excel</span>
+            <span class="badge bg-success">Pivot Tables</span>
+            <span class="badge bg-warning text-dark">Dashboard</span>
+
+            <br><br>
+
+            <a href="{% url 'sales_dashboard' %}"
+               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                View Details
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+        <div class="col-md-6">
+
+    <div class="card shadow h-100">
+
+        <img src="{% static 'home/images/projects/DashboardPBI.png' %}"
+             class="card-img-top"
+             alt="Power BI Dashboard">
+
+        <div class="card-body">
+
+            <h4>Sales Dashboard</h4>
+
+            <p>
+                Interactive Power BI dashboard using Power Query,
+                DAX and data visualization techniques.
+            </p>
+
+            <span class="badge bg-warning text-dark">Power BI</span>
+            <span class="badge bg-success">DAX</span>
+            <span class="badge bg-primary">Power Query</span>
+
+            <br><br>
+
+            <a href="{% url 'powerbi_dashboard' %}" class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <div class="col-md-6">
+
+    <div class="card shadow h-100">
+
+        <img src="{% static 'home/images/projects/dashboard_page1.png' %}"
+             class="card-img-top"
+             alt="Customer Churn Analysis">
+
+        <div class="card-body">
+
+            <h4>Customer Churn Analysis</h4>
+
+            <p>
+                Interactive dashboard analyzing customer churn,
+                retention, demographics and key business metrics.
+            </p>
+
+            <span class="badge bg-warning text-dark">Power BI</span>
+            <span class="badge bg-success">DAX</span>
+            <span class="badge bg-primary">Analytics</span>
+
+            <br><br>
+
+            <a href="{% url 'customer_churn' %}"
+               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                View Details
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    <div class="col-md-6">
+
+    <div class="card shadow h-100">
+
+        <img src="{% static 'home/images/projects/traffic_dashboard.png' %}"
+             class="card-img-top"
+             alt="Traffic Analytics Dashboard">
+
+        <div class="card-body">
+
+            <h4>Smart City Traffic Analytics</h4>
+
+            <p>
+                SQL and Power BI project analyzing traffic patterns,
+                congestion trends and weather impacts using smart city data.
+            </p>
+
+            <span class="badge bg-primary">SQL</span>
+            <span class="badge bg-success">MySQL</span>
+            <span class="badge bg-warning text-dark">Power BI</span>
+
+            <br><br>
+
+            <a href="{% url 'traffic_analytics' %}"
+               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                View Details
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+<section id="education" class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Education</h2>
+        <p class="text-muted">My academic journey.</p>
+    </div>
+
+    <div class="card shadow p-4">
+
+        <h4>Master of Computer Applications (MCA)</h4>
+        <p>Sambalpur University Institute of Information Technology(SUIIT)</p>
+        <p>2023 - 2025</p>
+
+        <hr>
+
+        <h4>Bachelor of Computer Applications (BCA)</h4>
+        <p>Rajkumar College of Information Technology and Management</p>
+        <p>2020 - 2023</p>
+
+    </div>
+
+</section>
+
+<section id="certificates" class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">Certificates</h2>
+
+        <p class="text-muted">
+            Professional certifications validating my technical knowledge and continuous learning.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Certificate 1 -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100 border-0">
+
+
+                <div class="card-body">
+
+                    <h5 class="fw-bold">
+                        Become a Python Data Analyst
+                    </h5>
+
+                    <p class="text-muted">
+                        Infosys Springboard
+                    </p>
+
+                    <p>
+                        Learned Python programming, data analysis,
+                        data manipulation and analytical problem solving.
+                    </p>
+
+                    <a href="{% static 'home/certificates/python-data-analyst.pdf' %}"
+                       target="_blank"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                         View Certificate
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Certificate 2 -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100 border-0">
+
+                
+                <div class="card-body">
+
+                    <h5 class="fw-bold">
+                        Object-Oriented Programming in Python 3
+                    </h5>
+
+                    <p class="text-muted">
+                        Infosys Springboard
+                    </p>
+
+                    <p>
+                        Learned classes, objects, inheritance,
+                        encapsulation and polymorphism using Python.
+                    </p>
+
+                    <a href="{% static 'home/certificates/oop-python.pdf' %}"
+                       target="_blank"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                         View Certificate
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+<!-- Certificate 3 -->
+ <div class="col-md-6">
+
+    <div class="card shadow h-100 border-0">
+
+        <div class="card-body">
+
+            <h5 class="fw-bold">
+                Data Analysis Internship
+            </h5>
+
+            <p class="text-muted">
+                Cognifyz Technologies
+            </p>
+
+            <p>
+                Completed a Data Analysis Internship involving data
+                cleaning, visualization, business insights, and analytical
+                problem solving using industry datasets.
+            </p>
+
+            <a href="{% static 'home/certificates/cognifyz-internship.pdf' %}"
+               target="_blank"
+               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                 View Certificate
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- Certificate 3 -->
+ <div class="col-md-6">
+
+    <div class="card shadow h-100 border-0">
+
+        
+        <div class="card-body">
+
+            <h5 class="fw-bold">
+                Deloitte Data Analytics Job Simulation
+            </h5>
+
+            <p class="text-muted">
+                Deloitte • Forage
+            </p>
+
+            <p>
+                Completed a virtual job simulation focused on real-world
+                data analytics and forensic technology tasks, gaining
+                practical experience in solving business problems using
+                analytical thinking.
+            </p>
+
+            <a href="{% static 'home/certificates/deloitte-job-simulation.pdf' %}"
+               target="_blank"
+               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                 View Certificate
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    </div>
+
+</section>
+<section id="contacts" class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">Contact Me</h2>
+
+        <p class="text-muted">
+            Let's connect.
+        </p>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-6">
+
+            <div class="card shadow p-4">
+
+                <h5>Email</h5>
+                <p>parweenbenazir@gmail.com</p>
+                <h5>Github</h5>
+               <p>
+<a href="https://github.com/Alisha2117" target="_blank">
+GitHub
+</a>
+</p>
+                <h5>LinkedIn</h5>
+                <p>
+<a href="https://www.linkedin.com/in/benazir2117/" target="_blank">
+LinkedIn
+</a>
+</p>
+            </div>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="card shadow p-4">
+
+                <form>
+
+                    <input class="form-control mb-3"
+                        placeholder="Your Name">
+
+                    <input class="form-control mb-3"
+                        placeholder="Your Email">
+
+                    <textarea class="form-control mb-3"
+                        rows="5"
+                        placeholder="Message"></textarea>
+
+                    <button class="btn btn-primary w-100">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="bg-dark text-white text-center py-4">
+
+<h5>DataForge</h5>
+
+<p>
+Designed & Developed by
+<strong>Benazir Parween</strong>
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
