@@ -549,30 +549,60 @@ LinkedIn
         </div>
 
         <div class="col-md-6">
+{% if messages %}
 
-            <div class="card shadow p-4">
+    {% for message in messages %}
 
-                <form>
+        <div class="alert alert-success">
 
-                    <input class="form-control mb-3"
-                        placeholder="Your Name">
-
-                    <input class="form-control mb-3"
-                        placeholder="Your Email">
-
-                    <textarea class="form-control mb-3"
-                        rows="5"
-                        placeholder="Message"></textarea>
-
-                    <button class="btn btn-primary w-100">
-                        Send Message
-                    </button>
-
-                </form>
-
-            </div>
+            {{ message }}
 
         </div>
+
+    {% endfor %}
+
+{% endif %}
+
+    <div class="card shadow p-4">
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <input
+                type="text"
+                name="name"
+                class="form-control mb-3"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                name="email"
+                class="form-control mb-3"
+                placeholder="Your Email"
+                required>
+
+            <textarea
+                name="message"
+                class="form-control mb-3"
+                rows="5"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button
+                type="submit"
+                class="btn btn-primary w-100">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
 
     </div>
 
