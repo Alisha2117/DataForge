@@ -155,38 +155,85 @@
 
     <div class="text-center mb-5">
 
-        <h2 class="fw-bold">Skills</h2>
+        <h2 class="fw-bold">Technical Skills</h2>
+
+        <p class="text-muted">
+            Technologies and tools used across my Data Analytics and AI projects.
+        </p>
 
     </div>
 
     <div class="row g-4">
 
+        <!-- Python -->
+
         <div class="col-md-3">
-            <div class="card shadow text-center p-4">
+            <div class="card shadow text-center p-4 h-100">
                 <i class="bi bi-filetype-py display-4 text-primary"></i>
-
-<h5 class="mt-3">Python</h5>
+                <h5 class="mt-3">Python</h5>
             </div>
         </div>
 
+        <!-- SQL -->
+
         <div class="col-md-3">
-            <div class="card shadow text-center p-4">
+            <div class="card shadow text-center p-4 h-100">
                 <i class="bi bi-database-fill display-4 text-success"></i>
-                <h5>SQL</h5>
+                <h5 class="mt-3">SQL</h5>
             </div>
         </div>
 
+        <!-- Power BI -->
+
         <div class="col-md-3">
-            <div class="card shadow text-center p-4">
+            <div class="card shadow text-center p-4 h-100">
                 <i class="bi bi-bar-chart-fill display-4 text-warning"></i>
-                <h5>Power BI</h5>
+                <h5 class="mt-3">Power BI</h5>
             </div>
         </div>
 
+        <!-- Excel -->
+
         <div class="col-md-3">
-            <div class="card shadow text-center p-4">
+            <div class="card shadow text-center p-4 h-100">
+                <i class="bi bi-file-earmark-spreadsheet-fill display-4 text-success"></i>
+                <h5 class="mt-3">Microsoft Excel</h5>
+            </div>
+        </div>
+
+        <!-- Django -->
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4 h-100">
                 <i class="bi bi-globe display-4 text-danger"></i>
-                <h5>Django</h5>
+                <h5 class="mt-3">Django</h5>
+            </div>
+        </div>
+
+        <!-- Machine Learning -->
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4 h-100">
+                <i class="bi bi-cpu-fill display-4 text-info"></i>
+                <h5 class="mt-3">Machine Learning</h5>
+            </div>
+        </div>
+
+        <!-- Data Visualization -->
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4 h-100">
+                <i class="bi bi-pie-chart-fill display-4 text-primary"></i>
+                <h5 class="mt-3">Data Visualization</h5>
+            </div>
+        </div>
+
+        <!-- Git & GitHub -->
+
+        <div class="col-md-3">
+            <div class="card shadow text-center p-4 h-100">
+                <i class="bi bi-github display-4 text-dark"></i>
+                <h5 class="mt-3">Git & GitHub</h5>
             </div>
         </div>
 
@@ -194,141 +241,191 @@
 
 </section>
 <section id="projects" class="container py-5">
+
     <div class="text-center mb-5">
-
         <h2 class="fw-bold">Featured Projects</h2>
-
+        <p class="text-muted">
+            Real-world Data Analytics and AI projects showcasing business intelligence,
+            visualization and machine learning skills.
+        </p>
     </div>
+
     <div class="row g-4">
 
-    <div class="col-md-6">
-
-    <div class="card shadow h-100">
-
-        
-        <div class="card-body">
-
-            <h4>Sales Performance Dashboard</h4>
-
-            <p>
-                Interactive Excel dashboard built using Pivot Tables,
-                Pivot Charts, Slicers and Conditional Formatting to
-                analyze sales performance across different regions,
-                categories and time periods.
-            </p>
-
-            <span class="badge bg-primary">Excel</span>
-            <span class="badge bg-success">Pivot Tables</span>
-            <span class="badge bg-warning text-dark">Dashboard</span>
-
-            <br><br>
-
-            <a href="{% url 'sales_dashboard' %}"
-               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
-
-                View Details
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-        <div class="col-md-6">
-
-    <div class="card shadow h-100">
-
-        
-        <div class="card-body">
-
-            <h4>Sales Dashboard</h4>
-
-            <p>
-                Interactive Power BI dashboard using Power Query,
-                DAX and data visualization techniques.
-            </p>
-
-            <span class="badge bg-warning text-dark">Power BI</span>
-            <span class="badge bg-success">DAX</span>
-            <span class="badge bg-primary">Power Query</span>
-
-            <br><br>
-
-            <a href="{% url 'powerbi_dashboard' %}" class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
-                View Details
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
+        <!-- SmartStock AI -->
 
         <div class="col-md-6">
 
-    <div class="card shadow h-100">
+            <div class="card shadow h-100">
 
-        
-        <div class="card-body">
+                <div class="card-body">
 
-            <h4>Customer Churn Analysis</h4>
+                    <h4>🤖 SmartStock-AI</h4>
 
-            <p>
-                Interactive dashboard analyzing customer churn,
-                retention, demographics and key business metrics.
-            </p>
+                    <p>
+                        AI-powered inventory and stock management system designed to
+                        monitor inventory, analyze sales trends and assist businesses
+                        with smarter stock decisions.
+                    </p>
 
-            <span class="badge bg-warning text-dark">Power BI</span>
-            <span class="badge bg-success">DAX</span>
-            <span class="badge bg-primary">Analytics</span>
+                    <span class="badge bg-primary">Python</span>
+                    <span class="badge bg-success">Django</span>
+                    <span class="badge bg-warning text-dark">AI</span>
+                    <span class="badge bg-danger">Machine Learning</span>
 
-            <br><br>
+                    <br><br>
 
-            <a href="{% url 'customer_churn' %}"
-               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+                    <a href="{% url 'smartstock_ai' %}"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
 
-                View Details
+                        View Details
 
-            </a>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Smart City Traffic Analytics -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h4>🚦 Smart City Traffic Analytics</h4>
+
+                    <p>
+                        SQL and Power BI project analyzing traffic patterns,
+                        congestion trends and weather impacts using smart city data.
+                    </p>
+
+                    <span class="badge bg-primary">SQL</span>
+                    <span class="badge bg-success">MySQL</span>
+                    <span class="badge bg-warning text-dark">Power BI</span>
+
+                    <br><br>
+
+                    <a href="{% url 'traffic_analytics' %}"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Customer Churn -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h4>📊 Customer Churn Analysis</h4>
+
+                    <p>
+                        Interactive dashboard analyzing customer churn,
+                        retention, demographics and key business metrics.
+                    </p>
+
+                    <span class="badge bg-warning text-dark">Power BI</span>
+                    <span class="badge bg-success">DAX</span>
+                    <span class="badge bg-primary">Analytics</span>
+
+                    <br><br>
+
+                    <a href="{% url 'customer_churn' %}"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Power BI Dashboard -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h4>📈 Sales Dashboard</h4>
+
+                    <p>
+                        Interactive Power BI dashboard using Power Query,
+                        DAX and data visualization techniques.
+                    </p>
+
+                    <span class="badge bg-warning text-dark">Power BI</span>
+                    <span class="badge bg-success">DAX</span>
+                    <span class="badge bg-primary">Power Query</span>
+
+                    <br><br>
+
+                    <a href="{% url 'powerbi_dashboard' %}"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Excel Dashboard -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h4>📑 Sales Performance Dashboard</h4>
+
+                    <p>
+                        Interactive Excel dashboard built using Pivot Tables,
+                        Pivot Charts, Slicers and Conditional Formatting to
+                        analyze sales performance across regions and categories.
+                    </p>
+
+                    <span class="badge bg-primary">Excel</span>
+                    <span class="badge bg-success">Pivot Tables</span>
+                    <span class="badge bg-warning text-dark">Dashboard</span>
+
+                    <br><br>
+
+                    <a href="{% url 'sales_dashboard' %}"
+                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </div>
 
         </div>
 
     </div>
-
-</div>
-    <div class="col-md-6">
-
-    <div class="card shadow h-100">
-
-        
-        <div class="card-body">
-
-            <h4>Smart City Traffic Analytics</h4>
-
-            <p>
-                SQL and Power BI project analyzing traffic patterns,
-                congestion trends and weather impacts using smart city data.
-            </p>
-
-            <span class="badge bg-primary">SQL</span>
-            <span class="badge bg-success">MySQL</span>
-            <span class="badge bg-warning text-dark">Power BI</span>
-
-            <br><br>
-
-            <a href="{% url 'traffic_analytics' %}"
-               class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
-
-                View Details
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
 
 </section>
 <section id="education" class="container py-5">

@@ -21,3 +21,6 @@ staticfiles/
 
 # Python cache
 *.pyc
+
+*.zip
+home/static/home/downloads/SmartStock-AI.zip

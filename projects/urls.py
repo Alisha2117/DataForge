@@ -15,4 +15,9 @@ urlpatterns = [
     views.traffic_analytics,
     name="traffic_analytics",
 ),
+    path(
+    "smartstock-ai/",
+    views.smartstock_ai,
+    name="smartstock_ai",
+),
 ]

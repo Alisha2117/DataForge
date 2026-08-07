@@ -15,3 +15,6 @@ def customer_churn(request):
 
 def traffic_analytics(request):
     return render(request, "projects/traffic_analytics.html")
+
+def smartstock_ai(request):
+    return render(request, "projects/smartstock_ai.html")
