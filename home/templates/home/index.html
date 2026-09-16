@@ -7,6 +7,7 @@
     <title>DataForge | Benazir Parween</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
     <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -114,6 +115,20 @@
 
         </div>
 
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="query-console">
+                <div class="query-console-titlebar">
+                    <span class="query-console-dot red"></span>
+                    <span class="query-console-dot yellow"></span>
+                    <span class="query-console-dot green"></span>
+                    <span class="query-console-label">dataforge_console — sql</span>
+                </div>
+                <div class="query-console-body" id="qc-body"></div>
+            </div>
+        </div>
     </div>
 
 </section>
@@ -720,6 +735,59 @@ Designed & Developed by
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+(function () {
+    const qcBody = document.getElementById('qc-body');
+    if (!qcBody) return;
+
+    const plainQuery =
+"SELECT name, role, skills\n" +
+"FROM analysts\n" +
+"WHERE name = 'Benazir Parween'\n" +
+"  AND focus = 'data_analytics';\n\n" +
+"-- 1 row returned in 0.02s";
+
+    const highlightedQuery =
+'<span class="qc-kw">SELECT</span> name, role, skills\n' +
+'<span class="qc-kw">FROM</span> analysts\n' +
+'<span class="qc-kw">WHERE</span> name = <span class="qc-str">\'Benazir Parween\'</span>\n' +
+'  <span class="qc-kw">AND</span> focus = <span class="qc-str">\'data_analytics\'</span>;\n\n' +
+'<span class="qc-com">-- 1 row returned in 0.02s</span>';
+
+    let i = 0;
+    const cursor = '<span class="query-console-cursor"></span>';
+
+    function typeChar() {
+        if (i <= plainQuery.length) {
+            qcBody.innerHTML = escapeHtml(plainQuery.slice(0, i)) + cursor;
+            i++;
+            setTimeout(typeChar, 18);
+        } else {
+            qcBody.innerHTML = highlightedQuery + cursor;
+        }
+    }
+
+    function escapeHtml(str) {
+        return str
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;');
+    }
+
+    // Start once the console scrolls into view
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                typeChar();
+                observer.disconnect();
+            }
+        });
+    }, { threshold: 0.3 });
+
+    observer.observe(qcBody);
+})();
+</script>
 
 </body>
 </html>
