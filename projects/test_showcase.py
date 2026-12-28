@@ -15,3 +15,16 @@ class ShowcaseTest(TestCase):
             self.assertTrue(links)
             for path in links:
                 self.assertTrue(finders.find(path), path)
+
+    def test_featured_apps(self):
+        for page in ("home", "project_list"):
+            response = self.client.get(reverse(page))
+            for name, label, repo in [
+                ("splitsmart", "SplitSmart", "SplitSmart"),
+                ("smartstock_ai", "SmartStock AI", "SmartStock-AI"),
+            ]:
+                self.assertContains(response, label)
+                self.assertContains(response, reverse(name))
+                self.assertContains(response, f"https://github.com/Alisha2117/{repo}")
+            self.assertContains(response, "home/reports/smartstock_ai.html")
+        self.assertContains(self.client.get(reverse("splitsmart")), "Split equally")

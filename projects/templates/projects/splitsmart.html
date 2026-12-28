@@ -1,0 +1,49 @@
+{% extends 'projects/showcase.html' %}
+{% block content %}
+<article>
+    <h1>SplitSmart</h1>
+    <p>One person paid for dinner. How much should everyone contribute?</p>
+    <form id="split" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:end">
+        <label>Bill (₹)<br>
+            <input id="bill" type="number" min="0.01" max="99999999" step="0.01" value="1250" required>
+        </label>
+        <label>People including the payer<br>
+            <input id="people" type="number" min="2" max="100" value="3" required>
+        </label>
+        <button type="submit">Split equally</button>
+    </form>
+    <output id="result" for="bill people" aria-live="polite"></output>
+    <p>This example divides the bill to the nearest paise. Any extra paise go to the first few shares. Nothing is saved.</p>
+    <h2>Inside the full app</h2>
+    <p>Invite friends to private groups, choose exact or percentage splits, schedule recurring bills and track balances. Record payments after settling outside the app.</p>
+    <p>Built with Python, Flask and SQLite.</p>
+    <a href="https://github.com/Alisha2117/SplitSmart">View SplitSmart on GitHub</a>
+    <a href="https://github.com/Alisha2117/SplitSmart#run-locally">Run locally</a>
+</article>
+<style>
+    #split input, #split button { box-sizing:border-box; max-width:100%; font:inherit; padding:.5rem; border:1px solid #849da5; border-radius:8px }
+    #split input { width:10rem }
+    #split button { background:#08655d; color:white; cursor:pointer }
+    #result { display:block; margin-top:1rem; padding:1rem; background:#edf8f6; font-weight:600 }
+    #result:empty { display:none }
+</style>
+<script>
+    const form = document.querySelector('#split');
+    const result = document.querySelector('#result');
+    const rupees = new Intl.NumberFormat('en-IN', {style:'currency', currency:'INR'});
+    function calculate() {
+        const total = Math.round(form.elements.bill.valueAsNumber * 100);
+        const people = form.elements.people.valueAsNumber;
+        const share = Math.floor(total / people);
+        const extra = total % people;
+        const group = (n, amount) => n + (n === 1 ? ' person pays ' : ' people pay ') +
+            rupees.format(amount / 100) + (n === 1 ? '' : ' each');
+        result.textContent = extra
+            ? group(extra, share + 1) + '. ' + group(people - extra, share) + '.'
+            : rupees.format(share / 100) + ' per person.';
+    }
+    form.addEventListener('input', () => { result.textContent = ''; });
+    form.addEventListener('submit', event => { event.preventDefault(); calculate(); });
+    calculate();
+</script>
+{% endblock %}
