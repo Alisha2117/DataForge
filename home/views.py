@@ -1,44 +1,43 @@
-from django.shortcuts import render
-from django.core.mail import send_mail
-from django.contrib import messages
+import logging
+from smtplib import SMTPException
+
+from django import forms
 from django.conf import settings
+from django.contrib import messages
+from django.core.mail import BadHeaderError, EmailMessage
+from django.shortcuts import redirect, render
+from django.urls import reverse
+
+from projects.catalog import PROJECTS
+
+CONTACT = "parweenbenazir@gmail.com"
+
+
+class ContactForm(forms.Form):
+    name = forms.CharField(max_length=100, widget=forms.TextInput(attrs={"autocomplete": "name"}))
+    email = forms.EmailField(widget=forms.EmailInput(attrs={"autocomplete": "email"}))
+    message = forms.CharField(max_length=4000, widget=forms.Textarea(attrs={"rows": 5}))
 
 
 def home(request):
-
-    if request.method == "POST":
-
-        name = request.POST.get("name")
-        email = request.POST.get("email")
-        message = request.POST.get("message")
-
-        full_message = f"""
-Name: {name}
-
-Email: {email}
-
-Message:
-
-{message}
-"""
-
+    form = ContactForm(request.POST if request.method == "POST" else None)
+    if form.is_valid():
+        data = form.cleaned_data
+        email = EmailMessage(
+            "DataForge portfolio enquiry",
+            f"From {data['name']} <{data['email']}>\n\n{data['message']}",
+            settings.EMAIL_HOST_USER, [CONTACT], reply_to=[data["email"]],
+        )
         try:
-            send_mail(
-                subject=f"Portfolio Contact Form - {name}",
-                message=full_message,
-                from_email=settings.EMAIL_HOST_USER,
-                recipient_list=["parweenbenazir@gmail.com"],
-                fail_silently=False,
-            )
-
-            print("EMAIL SENT SUCCESSFULLY")
-
-            messages.success(
-                request,
-                "Your message has been sent successfully!"
-            )
-
-        except Exception as e:
-            print("EMAIL ERROR:", e)
-
-    return render(request, "home/index.html")
+            sent = email.send()
+        except (OSError, SMTPException, BadHeaderError):
+            logging.getLogger(__name__).warning("Portfolio email delivery failed")
+            sent = 0
+        if sent:
+            messages.success(request, "Thanks, your message was sent.")
+            return redirect(reverse("home") + "#contacts")
+        form.add_error(None, "Delivery failed. Please try again or email me directly.")
+    return render(request, "home/index.html", {
+        "form": form, "contact": CONTACT, "projects": PROJECTS,
+        "skills": ["Python", "SQL", "Power BI", "Excel", "Django", "Flask", "Machine learning", "Data visualisation", "Git & GitHub"],
+    })

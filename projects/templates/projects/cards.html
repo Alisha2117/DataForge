@@ -1,0 +1,20 @@
+{% load static %}
+<div class="grid">
+{% for p in projects %}
+<article>
+<div class="eyebrow">0{{ forloop.counter }} &nbsp; / &nbsp; {{ p.area }}</div>
+<h3><a href="{% url p.key %}">{{ p.name }}</a></h3>
+<p>{{ p.intro }}</p>
+<small>{{ p.tools }}</small>
+<div class="actions">
+{% if p.report %}
+<a class="button" href="{% static 'home/reports/'|add:p.report|add:'.html' %}">{{ p.action|default:'Open report' }} →</a>
+<a href="{% url p.key %}" aria-label="{{ p.name }} details">Details</a>
+{% else %}
+<a class="button" href="{% url p.key %}">{{ p.action }} →</a>
+{% endif %}
+<a href="https://github.com/Alisha2117/{{ p.repo }}" aria-label="{{ p.name }} on GitHub">GitHub →</a>
+</div>
+</article>
+{% endfor %}
+</div>
