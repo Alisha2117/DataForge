@@ -28,3 +28,16 @@ class ShowcaseTest(TestCase):
                 self.assertContains(response, f"https://github.com/Alisha2117/{repo}")
             self.assertContains(response, "home/reports/smartstock_ai.html")
         self.assertContains(self.client.get(reverse("splitsmart")), "Split equally")
+
+    def test_new_portfolio_apps(self):
+        for page in ("home", "project_list"):
+            response = self.client.get(reverse(page))
+            for name, label in [("resolvit", "ResolvIT"), ("finguard", "FinGuard")]:
+                self.assertContains(response, label)
+                self.assertContains(response, reverse(name))
+                self.assertContains(response, f"https://github.com/Alisha2117/DataForge/tree/main/portfolio-apps/{label}")
+                self.assertTrue(finders.find(f"home/reports/{name}.html"))
+        for name in ("resolvit", "finguard"):
+            response = self.client.get(reverse(name))
+            self.assertEqual(response.status_code, 200)
+            self.assertContains(response, f"home/reports/{name}.html")

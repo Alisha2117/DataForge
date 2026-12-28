@@ -1,5 +1,15 @@
 """Shared content for the home page, project directory and detail pages."""
 PROJECTS = [
+    dict(key="resolvit", name="ResolvIT", area="IT service management",
+         repo="DataForge/tree/main/portfolio-apps/ResolvIT", tools="Python · FastAPI · SQL · scikit-learn",
+         intro="Manage support tickets, suggested issue categories, assignments and SLA deadlines.",
+         detail="The full backend includes role-based sign-in, a TF-IDF / Naive Bayes classifier, ticket workflow, audit history and SQL persistence. The browser demo uses sample tickets, local storage and simplified keyword suggestions.",
+         report="resolvit", action="Open demo"),
+    dict(key="finguard", name="FinGuard", area="Transaction risk monitoring",
+         repo="DataForge/tree/main/portfolio-apps/FinGuard", tools="Python · FastAPI · SQL · Isolation Forest",
+         intro="Assess synthetic transaction patterns, inspect risk indicators and review alerts.",
+         detail="The full app combines rule-based risk scoring with Isolation Forest trained on 1,200 synthetic normal transactions. Export the transaction queue to CSV and record review decisions. The browser demo uses simplified rules and local storage, not the Python model.",
+         report="finguard", action="Open demo"),
     dict(key="smartstock_ai", name="SmartStock AI", area="Demand forecasting",
          repo="SmartStock-AI", tools="Python · Streamlit · scikit-learn",
          intro="Predict monthly demand and decide which products to reorder using 5,000 simulated sales.",

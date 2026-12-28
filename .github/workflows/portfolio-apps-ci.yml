@@ -1,0 +1,23 @@
+name: Portfolio applications
+on:
+  push:
+    paths: ['portfolio-apps/**', '.github/workflows/portfolio-apps-ci.yml']
+  pull_request:
+    paths: ['portfolio-apps/**', '.github/workflows/portfolio-apps-ci.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        app: [ResolvIT, FinGuard]
+    defaults:
+      run:
+        working-directory: portfolio-apps/${{ matrix.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -v
+      - run: node --check web/main.js
