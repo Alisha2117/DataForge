@@ -1,0 +1,28 @@
+{% extends 'home/base.html' %}
+{% load static %}
+{% block title %}{{ project.name }} · Benazir Parween{% endblock %}
+{% block description %}{{ project.intro }}{% endblock %}
+{% block content %}
+<section class="wrap detail">
+<a href="{% url 'project_list' %}">← All projects</a>
+<h1>{{ project.name }}</h1>
+<div class="eyebrow">{{ project.tools }}</div>
+<p class="lead">{{ project.intro }}</p>
+<p>{{ project.detail }}</p>
+<div class="actions">
+{% if project.report %}
+{% static 'home/reports/'|add:project.report|add:'.html' as report %}
+<a class="button" href="{{ report }}">{{ project.action|default:'Open report' }} →</a>
+{% if project.file %}
+<a download href="{% static 'home/downloads/'|add:project.file %}">Download {{ project.file|slice:"-4:"|cut:"."|upper }}</a>
+{% else %}<a download href="{{ report }}">Save offline planner</a>{% endif %}
+{% else %}
+<a class="button" href="https://github.com/Alisha2117/SplitSmart#run-locally">Run the full app →</a>
+{% endif %}
+<a href="https://github.com/Alisha2117/{{ project.repo }}">GitHub →</a></div>
+{% if project.image %}
+<img class="preview" src="{% static 'home/images/Projects/'|add:project.image %}" alt="{{ project.name }} dashboard preview">
+{% endif %}
+{% if project.key == "splitsmart" %}{% include 'projects/splitsmart.html' %}{% endif %}
+</section>
+{% endblock %}

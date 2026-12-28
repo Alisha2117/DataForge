@@ -1,0 +1,42 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Benazir Parween · Data analytics portfolio{% endblock %} | DataForge</title>
+<meta name="description" content="{% block description %}Explore Benazir Parween’s Python apps, SQL analyses, interactive dashboards and machine learning projects.{% endblock %}">
+<link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="{% url 'home' %}"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path stroke="white" stroke-width="4" d="M9 23v-8m7 8V6m7 17V11"/></svg>DataForge</a>
+<button hidden id="toggle" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav" aria-label="Main">
+<a href="{% url 'home' %}#projects">Projects</a>
+<a href="{% url 'home' %}#about">About</a>
+<a href="{% url 'home' %}#skills">Skills</a>
+<a href="{% url 'home' %}#education">Education</a>
+<a href="{% url 'home' %}#certificates">Certificates</a>
+<a class="button dark" href="{% url 'home' %}#contacts">Contact me →</a>
+</nav></div></header>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer class="wrap bar"><span>© {% now 'Y' %} Benazir Parween</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const toggle = document.querySelector('#toggle'), nav = document.querySelector('#nav');
+const narrow = matchMedia('(max-width: 860px)');
+function menu(open) {
+  toggle.hidden = !narrow.matches;
+  nav.hidden = narrow.matches && !open;
+  toggle.setAttribute('aria-expanded', String(!nav.hidden));
+}
+toggle.onclick = () => menu(nav.hidden);
+nav.onclick = () => menu(false);
+narrow.onchange = () => menu(false);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && narrow.matches && !nav.hidden) { menu(false); toggle.focus(); }
+});
+menu(false);
+</script>
+</body></html>

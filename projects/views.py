@@ -1,23 +1,11 @@
-from django.shortcuts import render # type: ignore
+from django.shortcuts import render
+from .catalog import PROJECTS
+
 
 def project_list(request):
-    return render(request, "projects/project_list.html")
+    return render(request, "projects/project_list.html", {"projects": PROJECTS})
 
 
-def sales_dashboard(request):
-    return render(request, 'projects/sales_dashboard.html')
-
-def powerbi_dashboard(request):
-    return render(request, "projects/Powerbidashboard.html")
-
-def customer_churn(request):
-    return render(request, "projects/customer_churn.html")
-
-def traffic_analytics(request):
-    return render(request, "projects/traffic_analytics.html")
-
-def smartstock_ai(request):
-    return render(request, "projects/smartstock_ai.html")
-
-def splitsmart(request):
-    return render(request, "projects/splitsmart.html")
+def detail(request):
+    project = next(p for p in PROJECTS if p["key"] == request.resolver_match.url_name)
+    return render(request, "projects/detail.html", {"project": project})

@@ -1,12 +1,7 @@
-{% extends 'projects/showcase.html' %}{% load static %}{% block content %}<h1>Projects</h1>
-<article>
-    <h2>SplitSmart</h2>
-    <p>Manage group expenses, schedule recurring bills and track repayments in a Flask and SQLite app.</p>
-    <a href="{% url 'splitsmart' %}">Try a split →</a>
-    <a href="https://github.com/Alisha2117/SplitSmart">GitHub</a>
-</article>
-<article><h2>SmartStock AI</h2><p>Explore 99 products and 5,000 simulated transactions. Test different stock levels, compare forecasts with a trailing average and export an order plan.</p><a href="{% static 'home/reports/smartstock_ai.html' %}">Open interactive planner →</a> <a href="https://github.com/Alisha2117/SmartStock-AI">GitHub</a> <a href="{% url 'smartstock_ai' %}">Details</a></article>
-<article><h2>Regional sales</h2><p>Across 9,994 sales lines, revenue was $2,297,200.86 and profit was $286,397.02. Compare regions within each category.</p><a href="{% static 'home/reports/sales_dashboard.html' %}">Open interactive report →</a> <a href="https://github.com/Alisha2117/sales-performance-dashboard-excel">GitHub</a> <a href="{% url 'sales_dashboard' %}">Details</a></article>
-<article><h2>Discount profitability</h2><p>Overall profit margin was 12.47%. Filter by region to compare discounted lines with full-price sales. This comparison cannot isolate the effect of a discount.</p><a href="{% static 'home/reports/powerbidashboard.html' %}">Open interactive report →</a> <a href="https://github.com/Alisha2117/PowerBI-Sales-Dashboard">GitHub</a> <a href="{% url 'powerbi_dashboard' %}">Details</a></article>
-<article><h2>Customer churn</h2><p>1,869 of 7,043 customers left. Compare churn rates across contract lengths and internet services.</p><a href="{% static 'home/reports/customer_churn.html' %}">Open interactive report →</a> <a href="https://github.com/Alisha2117/Customer-Churn-Analysis">GitHub</a> <a href="{% url 'customer_churn' %}">Details</a></article>
-<article><h2>Traffic analytics</h2><p>48,187 observations represent 40,575 distinct timestamps. Counting each timestamp once gives an average volume of 3,290.65.</p><a href="{% static 'home/reports/traffic_analytics.html' %}">Open interactive report →</a> <a href="https://github.com/Alisha2117/smart-city-traffic-analytics">GitHub</a> <a href="{% url 'traffic_analytics' %}">Details</a></article>{% endblock %}
+{% extends 'home/base.html' %}
+{% block title %}Projects · Benazir Parween{% endblock %}
+{% block content %}
+<section class="wrap"><div class="eyebrow">Benazir Parween</div>
+<h1>Projects</h1>
+{% include "projects/cards.html" %}</section>
+{% endblock %}
