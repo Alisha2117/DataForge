@@ -18,3 +18,6 @@ def traffic_analytics(request):
 
 def smartstock_ai(request):
     return render(request, "projects/smartstock_ai.html")
+
+def splitsmart(request):
+    return render(request, "projects/splitsmart.html")

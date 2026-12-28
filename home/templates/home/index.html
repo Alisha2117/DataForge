@@ -260,47 +260,50 @@
     <div class="text-center mb-5">
         <h2 class="fw-bold">Featured Projects</h2>
         <p class="text-muted">
-            Real-world Data Analytics and AI projects showcasing business intelligence,
-            visualization and machine learning skills.
+            Explore web apps, demand forecasts and interactive business dashboards.
         </p>
+        <a href="{% url 'project_list' %}">Browse all projects →</a>
     </div>
 
     <div class="row g-4">
-
-        <!-- SmartStock AI -->
+        <div class="col-md-6">
+            <div class="card shadow h-100">
+                <div class="card-body d-flex flex-column">
+                    <h4>🧾 SplitSmart</h4>
+                    <p>Share bills with friends, split expenses equally or by exact amounts
+                       or percentages, and see who owes whom.</p>
+                    <div class="mb-4">
+                        <span class="badge bg-primary">Python</span>
+                        <span class="badge bg-success">Flask</span>
+                        <span class="badge bg-warning text-dark">SQLite</span>
+                    </div>
+                    <div class="mt-auto d-flex flex-wrap align-items-center gap-3">
+                        <a href="{% url 'splitsmart' %}" class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">Try a split</a>
+                        <a href="https://github.com/Alisha2117/SplitSmart" aria-label="SplitSmart on GitHub">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <div class="col-md-6">
-
             <div class="card shadow h-100">
-
-                <div class="card-body">
-
-                    <h4>🤖 SmartStock-AI</h4>
-
-                    <p>
-                        AI-powered inventory and stock management system designed to
-                        monitor inventory, analyze sales trends and assist businesses
-                        with smarter stock decisions.
-                    </p>
-
-                    <span class="badge bg-primary">Python</span>
-                    <span class="badge bg-success">Django</span>
-                    <span class="badge bg-warning text-dark">AI</span>
-                    <span class="badge bg-danger">Machine Learning</span>
-
-                    <br><br>
-
-                    <a href="{% url 'smartstock_ai' %}"
-                       class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">
-
-                        View Details
-
-                    </a>
-
+                <div class="card-body d-flex flex-column">
+                    <h4>🤖 SmartStock AI</h4>
+                    <p>Forecast monthly demand for 99 products, adjust inventory levels
+                       and export a replenishment plan based on 5,000 simulated sales.</p>
+                    <div class="mb-4">
+                        <span class="badge bg-primary">Python</span>
+                        <span class="badge bg-success">Streamlit</span>
+                        <span class="badge bg-warning text-dark">SQLite</span>
+                        <span class="badge bg-danger">scikit-learn</span>
+                    </div>
+                    <div class="mt-auto d-flex flex-wrap align-items-center gap-3">
+                        <a href="{% url 'smartstock_ai' %}" class="btn btn-dark btn-lg px-4 py-2 rounded-pill shadow">View Details</a>
+                        <a href="{% static 'home/reports/smartstock_ai.html' %}">Open planner</a>
+                        <a href="https://github.com/Alisha2117/SmartStock-AI" aria-label="SmartStock AI on GitHub">GitHub</a>
+                    </div>
                 </div>
-
             </div>
-
         </div>
 
         <!-- Smart City Traffic Analytics -->
